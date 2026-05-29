@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.aksara_cache/
+.aksara_autosave/
+.aksara_state.json
+dist/
+build/
