@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/aksara-logo.png" alt="Aksara logo" width="180">
+</p>
+
 # Aksara
 
 Aksara adalah aplikasi word processing berbasis PySide6 dengan tampilan ribbon bergaya Microsoft Word, tema coklat, pola batik, logo kustom, dan workflow dokumen utama berbasis `.docx`.
